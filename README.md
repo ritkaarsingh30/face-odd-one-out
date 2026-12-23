@@ -16,7 +16,7 @@ No build step, no framework: plain HTML, CSS and JavaScript.
 | `config.js` | **The only file you edit:** Sheet URL and the list of rounds |
 | `game.js` | Shuffles rounds and photo positions, times each pick, sends answers |
 | `apps-script/Code.gs` | Paste into the Google Sheet; receives answers and adds rows |
-| `tools/prep_images.py` | Crops photos to the same square size and strips metadata |
+| `tools/prep_images.py` | Crops photos to the same 512px square and strips metadata |
 | `tools/score.py` | Turns the downloaded Answers CSV into a score per personality |
 | `images/<name>/` | `1.jpg`, `2.jpg`, `3.jpg` (same person) and `lookalike.jpg` |
 
@@ -31,8 +31,8 @@ Answers are sent after every round, so a friend who quits halfway still counts.
 
 ### 1. Add the real photos
 
-The `images/` folders hold labelled placeholders so the game runs now.
-Replace them before you share the link (see `IMAGES.md` for which photo goes where).
+The `images/` folders already hold the 24 test photos (see `IMAGES.md` for where each came from).
+To swap one, put the new raw files in a folder and run:
 
 ```bash
 pip install pillow

@@ -1,4 +1,4 @@
-"""Crop images to a centred square, resize to 800px and save as clean JPEGs.
+"""Crop images to a centred square, resize to 512px and save as clean JPEGs.
 
 All 4 photos in a round should look alike in size and framing, so that
 people judge the face and not the file. Saving fresh JPEGs also drops
@@ -11,7 +11,7 @@ from pathlib import Path
 
 from PIL import Image, ImageOps
 
-SIZE = 800
+SIZE = 512  # big enough for a 2 x 2 grid on a phone
 
 
 def prep(src: Path, dst: Path) -> None:

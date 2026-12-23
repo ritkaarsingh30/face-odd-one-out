@@ -1,24 +1,22 @@
-# Image checklist
+# Where each photo came from
 
-Each personality needs 4 single-person photos (not sheet panels, which would give it away).
-`1`, `2`, `3` = made with the reference sheet attached. `lookalike` = the same face prompt
-run in a **new chat with no image attached**, so it matches the description but not the face.
-
-Prompts for Kaveri, Tunde, Harbans and Fumiko are in the "AI personality face test" doc.
-Prompts for Simran and Ciarán are in the Persona Bank page.
+`1`, `2`, `3` = the same personality. `lookalike` = the same face prompt run in a
+**new Gemini chat with no image attached**, so it matches the description but not the face.
+Photo 1 and the lookalike are both plain grey studio portraits, so the background alone
+doesn't give the lookalike away.
 
 | Personality | 1 | 2 | 3 | lookalike |
 |---|---|---|---|---|
-| Kaveri | Gemini master face (exists) | Gemini fresh-chat scene with sheet (exists) | ChatGPT flower market (exists) | Gemini text-only control (exists) |
-| Tunde | Gemini master face (exists) | ChatGPT Lagos street food (exists) | **New:** Gemini scene, sheet attached | **New:** Gemini, no image |
-| Harbans | Gemini master face (exists) | ChatGPT village courtyard (exists) | **New:** Gemini scene, sheet attached | **New:** Gemini, no image |
-| Fumiko | Gemini master face (exists) | **New:** ChatGPT scene, sheet attached | **New:** Gemini scene, sheet attached | **New:** Gemini, no image |
-| Simran | **New:** Gemini master face | **New:** ChatGPT scene, sheet attached | **New:** Gemini scene, sheet attached | **New:** Gemini, no image |
-| Ciarán | **New:** Gemini master face | **New:** ChatGPT scene, sheet attached | **New:** Gemini scene, sheet attached | **New:** Gemini, no image |
+| Kaveri | Gemini master face | Gemini kitchen scene, same chat | ChatGPT flower market, sheet attached | Gemini, no image |
+| Tunde | Gemini master face | ChatGPT Lagos street food, sheet attached | Gemini beach scene, same chat | Gemini, no image |
+| Harbans | Gemini master face | ChatGPT village courtyard, sheet attached | Gemini park scene, same chat | Gemini, no image |
+| Fumiko | Gemini master face | ChatGPT Osaka market, sheet attached | Gemini kitchen scene, same chat | Gemini, no image |
+| Simran | Gemini master face | ChatGPT Amritsar dhaba, sheet attached | Gemini yoga studio, same chat | Gemini, no image |
+| Ciarán | Gemini master face | ChatGPT Cork cliff walk, sheet attached | Gemini coffee roastery, same chat | Gemini, no image |
 
-Simran and Ciarán also need a character sheet made first (Gemini Images tool, master face attached).
+Made on Dec 21 and Dec 23, 2026, in Gemini (Pro plan) and ChatGPT (free plan).
+Photos are screen captures of each tool's image viewer, cropped to the face by
+`tools/prep_images.py`, which also cuts off Gemini's corner sparkle mark.
 
-Tips from the earlier test:
-- Start from Gemini's Images tool (gemini.google.com/image); a first prompt in a normal chat often errors.
-- Keep Gemini prompts to 40 to 60 words.
-- Pick scenes where the face is clearly visible, roughly head-and-shoulders, so the square crop keeps it.
+To swap a photo: save it as `raw/<name>/<1|2|3|lookalike>.png`, then
+`python tools/prep_images.py raw/<name> images/<name>`.
