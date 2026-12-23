@@ -1,0 +1,5 @@
+raw/
+__pycache__/
+*.csv
+.DS_Store
+.vercel

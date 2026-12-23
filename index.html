@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spot the odd one out</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <!-- Screen 1: intro -->
+    <section id="intro" class="screen">
+      <h1>Spot the odd one out</h1>
+      <p>Each round shows 4 photos. Three are the same person. One is someone else.</p>
+      <p>Tap the one who is a different person. Go with your first instinct.</p>
+      <label for="name">Your name (optional)</label>
+      <input id="name" type="text" autocomplete="off" placeholder="e.g. Aman">
+      <button id="start" class="primary">Start</button>
+    </section>
+
+    <!-- Screen 2: one round -->
+    <section id="round" class="screen" hidden>
+      <p id="progress" class="muted"></p>
+      <h2>Which one is a different person?</h2>
+      <div id="grid" class="grid"></div>
+      <button id="unsure" class="ghost">I can't tell, they all look the same</button>
+    </section>
+
+    <!-- Screen 3: done -->
+    <section id="done" class="screen" hidden>
+      <h1>Thanks!</h1>
+      <p id="result"></p>
+      <p class="muted">Your answers are saved. You can close this page.</p>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
