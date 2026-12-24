@@ -4,7 +4,7 @@
 
 // 1. Paste your Apps Script web app URL here (see README, step 2).
 //    Leave it empty to play without saving (answers print to the console).
-const SHEET_URL = "";
+const SHEET_URL = "https://script.google.com/macros/s/AKfycbwLYLaJ4L_Fkq6vviaFGdfBrgbqGCVTxB4hSHl3iXyhl-Gfe_hLqdUu5y-M2eetX53UGA/exec";
 
 // 2. One entry per personality. Each round shows 4 images:
 //    the 3 in `same` are one person, `lookalike` is a different person
