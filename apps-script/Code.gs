@@ -1,6 +1,12 @@
 // Code.gs: paste this into Extensions > Apps Script in your Google Sheet.
 // It receives one answer per request from the game and adds it as a row.
 
+/**
+ * @OnlyCurrentDoc
+ * Limits the script's permission to this one spreadsheet,
+ * instead of every spreadsheet in your Drive.
+ */
+
 const SHEET_NAME = "Answers";
 
 const COLUMNS = [
